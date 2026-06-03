@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.longines.com/en-us",
+  "path": "en-us",
+  "timestamp": "2026-06-03T13:39:32.145Z",
+  "title": "Longines® Watches Official International website | LONGINES US",
+  "template": "homepage",
+  "blocks": [
+    "carousel-hero",
+    "cards-product",
+    "cards-product",
+    "cards-overlay",
+    "cards-overlay",
+    "columns-feature",
+    "cards-discover"
+  ]
+}

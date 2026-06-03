@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-discover",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-06-03T11:23:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.longines.com/en-us",
+    "originPage": "homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "discover-links",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + title below + CTA link",
+    "buttonCount": 1,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "discovery/explore sections",
+      "service links with imagery",
+      "cards with image above and text below"
+    ],
+    "notSuitableFor": [
+      "product grids with pricing",
+      "text-overlay image tiles",
+      "compact cards without images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en-us"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-03T11:23:00.000Z"
+  }
+}

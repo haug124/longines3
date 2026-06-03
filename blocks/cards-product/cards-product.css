@@ -1,0 +1,193 @@
+/* Cards Product Block - Tab labels and product list styling */
+
+/* Block wrapper - full width within section */
+.cards-product-wrapper {
+  padding: 0 !important;
+}
+
+/* Block container - tab labels */
+.cards-product {
+  padding: 50px 0 30px;
+}
+
+.cards-product > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.cards-product > ul > li {
+  border: none;
+  background-color: transparent;
+}
+
+.cards-product .cards-product-card-body {
+  margin: 0;
+}
+
+.cards-product .cards-product-card-body p {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--body-font-family);
+  text-transform: uppercase;
+  color: var(--text-color);
+  letter-spacing: normal;
+  line-height: 1.25;
+}
+
+/* Product list - the UL in default-content-wrapper within the same section */
+.cards-product-container > .default-content-wrapper > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 16px;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: auto hidden;
+  gap: 5px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.cards-product-container > .default-content-wrapper > ul::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual product card */
+.cards-product-container > .default-content-wrapper > ul > li {
+  flex: 0 0 220px;
+  min-width: 0;
+}
+
+/* All paragraphs in product cards */
+.cards-product-container > .default-content-wrapper > ul > li > p {
+  margin: 0;
+  padding: 0;
+}
+
+/* Image paragraph (first p containing the picture link) */
+.cards-product-container > .default-content-wrapper > ul > li > p:first-child {
+  margin-bottom: 0;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:first-child a {
+  display: block;
+  background-color: #ececec;
+  aspect-ratio: 4 / 5;
+  position: relative;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:first-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Badge/label (2nd p) */
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(2) {
+  margin-top: 12px;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(2) a {
+  font-size: 12px;
+  font-weight: 500;
+  color: #666;
+  text-transform: none;
+  text-decoration: none;
+  letter-spacing: normal;
+  line-height: 1.6;
+}
+
+/* Product name (3rd p) */
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(3) {
+  margin-top: 4px;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(3) a {
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--body-font-family);
+  color: #252525;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: normal;
+  line-height: 1.25;
+}
+
+/* Product details (4th p) */
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(4) {
+  margin-top: 4px;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(4) a {
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--body-font-family);
+  color: #252525;
+  text-transform: none;
+  text-decoration: none;
+  letter-spacing: normal;
+  line-height: 1.6;
+}
+
+/* Price (5th p - no link) */
+.cards-product-container > .default-content-wrapper > ul > li > p:nth-child(5) {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--body-font-family);
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Shop now / CTA (last p) */
+.cards-product-container > .default-content-wrapper > ul > li > p:last-child {
+  margin-top: 8px;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:last-child a {
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--body-font-family);
+  color: #252525;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  letter-spacing: normal;
+  line-height: 1.6;
+}
+
+.cards-product-container > .default-content-wrapper > ul > li > p:last-child a:hover {
+  color: var(--link-hover-color);
+}
+
+/* Skip links around product list */
+/* stylelint-disable-next-line no-descending-specificity */
+.cards-product-container > .default-content-wrapper > p:has(a[href*="product-list"]) {
+  display: none;
+}
+
+/* Headings before the product list (section titles like "Graduation Gifts", "Master") */
+.cards-product-container > .default-content-wrapper > h2 {
+  display: none;
+}
+
+@media (width >= 900px) {
+  .cards-product > ul {
+    gap: 24px;
+  }
+
+  .cards-product-container > .default-content-wrapper > ul {
+    padding: 0 32px;
+    gap: 5px;
+  }
+
+  .cards-product-container > .default-content-wrapper > ul > li {
+    flex: 0 0 299px;
+  }
+}

@@ -1,0 +1,82 @@
+/* Block: cards-discover
+   Source: Longines "Discover the World" section - 3-column service cards
+   Layout: portrait image (4:5) + centered title + "Discover" text link */
+
+.cards-discover > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cards-discover > ul > li {
+  background-color: transparent;
+  text-align: center;
+}
+
+.cards-discover .cards-discover-card-image {
+  line-height: 0;
+}
+
+.cards-discover .cards-discover-card-image picture {
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.cards-discover > ul > li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+}
+
+.cards-discover .cards-discover-card-body {
+  padding-top: 40px;
+}
+
+.cards-discover .cards-discover-card-body h2 {
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--body-font-family);
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.cards-discover .cards-discover-card-body p {
+  margin: 20px 0 0;
+}
+
+.cards-discover .cards-discover-card-body a:any-link {
+  color: var(--text-color);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--body-font-family);
+  text-decoration: none;
+  text-transform: none;
+  background: none;
+  border: none;
+  padding: 0;
+  letter-spacing: normal;
+}
+
+.cards-discover .cards-discover-card-body a:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (width >= 900px) {
+  .cards-discover > ul {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .cards-discover > ul > li {
+    flex: 1;
+  }
+}

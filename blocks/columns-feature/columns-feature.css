@@ -1,0 +1,111 @@
+/* Block: columns-feature */
+
+/* Mobile-first: stacked layout */
+.columns-feature {
+  color: var(--text-color);
+  padding: 40px 0;
+}
+
+.columns-feature > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns-feature > div > div {
+  order: 1;
+}
+
+.columns-feature > div > .columns-feature-img-col {
+  order: 0;
+}
+
+/* Text cell */
+.columns-feature > div > div:not(.columns-feature-img-col) {
+  padding: 30px 10px 0;
+  text-align: center;
+}
+
+.columns-feature h2 {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: var(--heading-font-family);
+  line-height: 1.14;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.columns-feature p {
+  font-size: 13px;
+  font-family: var(--body-font-family);
+  line-height: 1.6;
+  color: var(--text-color);
+  margin: 20px 0 0;
+}
+
+/* Image cell */
+.columns-feature > div > .columns-feature-img-col img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Links - no button styling, plain text links */
+.columns-feature a:any-link {
+  color: var(--text-color);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.columns-feature a:hover {
+  color: var(--link-hover-color);
+}
+
+/* Desktop layout */
+@media (width >= 900px) {
+  .columns-feature {
+    padding: 60px 0;
+  }
+
+  .columns-feature > div {
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .columns-feature > div > div {
+    order: unset;
+  }
+
+  .columns-feature > div > .columns-feature-img-col {
+    flex: 0 0 70%;
+    order: unset;
+  }
+
+  .columns-feature > div > .columns-feature-img-col img {
+    aspect-ratio: 5 / 3;
+    object-fit: cover;
+  }
+
+  .columns-feature > div > div:not(.columns-feature-img-col) {
+    flex: 1;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .columns-feature h2 {
+    font-size: 35px;
+    line-height: 1.14;
+  }
+
+  .columns-feature p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 30px 0 0;
+  }
+}

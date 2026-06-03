@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-feature",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-06-03T11:23:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.longines.com/en-us",
+    "originPage": "homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "product-feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + description + large image",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product feature highlights",
+      "editorial content with large image",
+      "collection showcases with descriptive text"
+    ],
+    "notSuitableFor": [
+      "multi-column text layouts",
+      "icon grids",
+      "comparison tables"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en-us"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-03T11:23:00.000Z"
+  }
+}

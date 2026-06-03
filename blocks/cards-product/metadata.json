@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-product",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-06-03T11:23:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.longines.com/en-us",
+    "originPage": "homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "product-grid",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "product image + name + price",
+    "buttonCount": 0,
+    "imageCount": 5
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product listing grids",
+      "watch collection displays",
+      "commerce product cards with image and details"
+    ],
+    "notSuitableFor": [
+      "editorial content cards",
+      "cards with long descriptions",
+      "icon-based feature cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en-us"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-03T11:23:00.000Z"
+  }
+}

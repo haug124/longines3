@@ -1,0 +1,125 @@
+/* Block: cards-overlay
+   Full-bleed image tiles with text overlay at bottom center.
+   Source: longines.com grid with md:aspect-233/325, 3-col, 10px gap */
+
+/* Full-width wrapper override */
+.cards-overlay-wrapper {
+  max-width: 100% !important;
+  padding: 0 10px !important;
+}
+
+.cards-overlay > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.cards-overlay > ul > li {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+/* Gradient overlay for text readability */
+.cards-overlay > ul > li::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(0 0 0 / 45%) 0%, rgb(0 0 0 / 15%) 40%, transparent 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Image fills entire card */
+.cards-overlay .cards-overlay-card-image {
+  position: absolute;
+  inset: 0;
+  line-height: 0;
+}
+
+.cards-overlay .cards-overlay-card-image picture {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cards-overlay > ul > li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text overlay at bottom center */
+.cards-overlay .cards-overlay-card-body {
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  padding: 0 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  z-index: 2;
+}
+
+.cards-overlay .cards-overlay-card-body h2 {
+  font-size: 30px;
+  font-weight: 700;
+  font-family: var(--heading-font-family);
+  line-height: 1;
+  color: #fff;
+  margin: 0;
+}
+
+.cards-overlay .cards-overlay-card-body p {
+  margin: 0;
+}
+
+/* CTA link styles */
+.cards-overlay .cards-overlay-card-body a:any-link {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--body-font-family);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  letter-spacing: normal;
+  line-height: 1.4;
+}
+
+.cards-overlay .cards-overlay-card-body a:hover {
+  color: #fff;
+  opacity: 0.8;
+}
+
+/* Desktop: responsive columns with taller aspect ratio */
+@media (width >= 900px) {
+  .cards-overlay > ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards-overlay > ul:has(> li:nth-child(2)):not(:has(> li:nth-child(3))) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-overlay > ul > li {
+    aspect-ratio: 233 / 325;
+  }
+
+  .cards-overlay .cards-overlay-card-body {
+    gap: 30px;
+  }
+
+  .cards-overlay .cards-overlay-card-body h2 {
+    font-size: 35px;
+    line-height: 35px;
+  }
+}

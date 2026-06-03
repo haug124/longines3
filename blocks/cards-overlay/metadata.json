@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-overlay",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-06-03T11:23:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.longines.com/en-us",
+    "originPage": "homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "category-tiles",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "full-bleed image + heading overlay + CTA",
+    "buttonCount": 1,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category navigation tiles",
+      "full-bleed image cards with text overlay",
+      "promotional image grids with minimal text"
+    ],
+    "notSuitableFor": [
+      "text-heavy cards with descriptions",
+      "product listing cards",
+      "cards without images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en-us"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-03T11:23:00.000Z"
+  }
+}

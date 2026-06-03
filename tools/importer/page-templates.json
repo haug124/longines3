@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "projectType": "doc"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.longines.com/en-us"
+      ],
+      "description": "Longines US homepage with hero banners, featured collections, and brand storytelling",
+      "blocks": [
+        {
+          "name": "carousel-hero",
+          "instances": [
+            "main > .relative.mb-3"
+          ]
+        },
+        {
+          "name": "cards-product",
+          "instances": [
+            ".Blocks_Wrapper_mt1__Z7CrD:has(#time-for-dad-tab-0)",
+            ".Blocks_Wrapper_mt1__Z7CrD:has(#dolcevita-tab-0)"
+          ]
+        },
+        {
+          "name": "cards-overlay",
+          "instances": [
+            ".Grid_Wrapper_full__1nv_T .grid.md\\:grid-cols-3",
+            ".Grid_Wrapper_full__1nv_T .grid.md\\:grid-cols-2"
+          ]
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            ".AnimEntry_Animated__TK_C9:has(h2.text-titleSerifMedium)"
+          ]
+        },
+        {
+          "name": "cards-discover",
+          "instances": [
+            ".Blocks_Wrapper_mb2__zSXLA .swiper"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero Slider",
+          "selector": "main > .relative.mb-3",
+          "style": null,
+          "blocks": [
+            "carousel-hero"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Product Carousel 1",
+          "selector": "main > .relative.mb-3 + .Blocks_Wrapper_mt1__Z7CrD",
+          "style": null,
+          "blocks": [
+            "cards-product"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Category Tiles 3-Column",
+          "selector": ".Grid_Wrapper_full__1nv_T:has(.md\\:grid-cols-3)",
+          "style": null,
+          "blocks": [
+            "cards-overlay"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Feature Product",
+          "selector": ".AnimEntry_Animated__TK_C9:has(h2.text-titleSerifMedium)",
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Category Tiles 2-Column",
+          "selector": ".Grid_Wrapper_full__1nv_T:has(.md\\:grid-cols-2)",
+          "style": null,
+          "blocks": [
+            "cards-overlay"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "Product Carousel 2",
+          "selector": ".Blocks_Wrapper_mt1__Z7CrD:has(#dolcevita-tab-0)",
+          "style": null,
+          "blocks": [
+            "cards-product"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7",
+          "name": "Discover World of Longines",
+          "selector": ".Blocks_Wrapper_mt1__Z7CrD.Blocks_Wrapper_mb2__zSXLA",
+          "style": null,
+          "blocks": [
+            "cards-discover"
+          ],
+          "defaultContent": [
+            "h1.text-titleSerifLarge"
+          ]
+        }
+      ]
+    }
+  ]
+}
