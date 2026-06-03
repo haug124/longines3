@@ -23,7 +23,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(0 0 0 / 50%) 0%, rgb(0 0 0 / 0%) 50%);
+  background: linear-gradient(to top, rgb(0 0 0 / 50%) 0%, rgb(0 0 0 / 0%) 60%);
   z-index: 2;
   pointer-events: none;
 }
@@ -54,10 +54,16 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: center;
+  justify-content: flex-end;
   position: relative;
   width: 100%;
-  min-height: calc(100svh - var(--nav-height, 69px));
+  aspect-ratio: 3 / 4;
+}
+
+@media (width >= 900px) {
+  .carousel-hero .carousel-hero-slide {
+    aspect-ratio: 16 / 7;
+  }
 }
 
 .carousel-hero .carousel-hero-slide[aria-hidden="true"] {
@@ -69,6 +75,7 @@
   position: absolute;
   inset: 0;
   z-index: 0;
+  background-color: var(--light-color);
 }
 
 .carousel-hero .carousel-hero-slide-image picture {
@@ -89,16 +96,20 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 0 24px;
-  margin-top: auto;
-  margin-bottom: 100px;
+  padding: 0 24px 60px;
   max-width: 100%;
+}
+
+@media (width >= 900px) {
+  .carousel-hero .carousel-hero-slide-content {
+    padding: 0 60px 80px;
+  }
 }
 
 /* Heading */
 .carousel-hero .carousel-hero-slide-content h2 {
   font-family: var(--heading-font-family);
-  font-size: 35px;
+  font-size: 28px;
   font-weight: 700;
   line-height: 1.14;
   color: var(--text-color);
@@ -106,21 +117,30 @@
   text-transform: none;
 }
 
+@media (width >= 900px) {
+  .carousel-hero .carousel-hero-slide-content h2 {
+    font-size: 45px;
+  }
+}
+
 /* Paragraph reset - handled in button section below */
 
-/* CTA Buttons - target links directly since EDS may not add .button class inside blocks */
+/* CTA Buttons */
+.carousel-hero .carousel-hero-slide-content p {
+  margin: 4px 0;
+}
+
 .carousel-hero .carousel-hero-slide-content p a:any-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 50px;
-  min-height: 50px;
-  padding: 2px 35px;
+  height: 44px;
+  padding: 0 32px;
   font-family: var(--body-font-family);
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: normal;
-  text-transform: none;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
   background-color: var(--text-color);
   color: #fff;
   border: 1px solid var(--text-color);
@@ -137,11 +157,6 @@
   text-decoration: none;
 }
 
-/* Multiple buttons - stack with gap */
-.carousel-hero .carousel-hero-slide-content p {
-  margin: 0 8px 8px 0;
-  display: inline-block;
-}
 
 /* Slide indicators - positioned at bottom */
 .carousel-hero nav {
