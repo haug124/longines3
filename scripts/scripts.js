@@ -1,5 +1,4 @@
 import {
-  buildBlock,
   loadHeader,
   loadFooter,
   decorateIcons,
@@ -16,22 +15,8 @@ import {
  * Builds hero block and prepends to main in a new section.
  * @param {Element} main The container element
  */
-function buildHeroBlock(main) {
-  const h1 = main.querySelector('h1');
-  const picture = main.querySelector('picture');
-  // eslint-disable-next-line no-bitwise
-  if (h1 && picture && (h1.compareDocumentPosition(picture) & Node.DOCUMENT_POSITION_PRECEDING)) {
-    const picInBlock = picture.closest('div[class]')
-      && picture.closest('div[class]').className !== 'section'
-      && picture.closest('div[class]').className !== '';
-    const h1InBlock = h1.closest('div[class]')
-      && h1.closest('div[class]').className !== 'section'
-      && h1.closest('div[class]').className !== '';
-    if (picInBlock || h1InBlock) return;
-    const section = document.createElement('div');
-    section.append(buildBlock('hero', { elems: [picture, h1] }));
-    main.prepend(section);
-  }
+function buildHeroBlock() {
+  // Auto-hero disabled: this site uses carousel-hero block instead
 }
 
 /**
